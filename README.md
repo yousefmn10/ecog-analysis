@@ -10,7 +10,7 @@ All the plots are in the [figures folder](figures/).
 
 Download [SubjectNY394.zip](https://download.fieldtriptoolbox.org/tutorial/SubjectNY394.zip) and put the extracted `SubjectNY394` folder inside `data/`. The scripts look for `NY394_VisualLoc_R1.edf` and `NY394_trl.mat` in `data/SubjectNY394/`.
 
-The scripts are ran in this order from the project folder.
+Run the scripts in this order from the project folder.
 
 ```bash
 python -m pip install -r requirements.txt
