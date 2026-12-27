@@ -1,0 +1,22 @@
+# Local participant data and intermediate analysis files
+/data/
+/SubjectNY394/
+/SubjectNY394.zip
+*.edf
+*.mat
+*.fif
+*.fif.gz
+*.npz
+
+# Python environment and caches
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local notes and project archives
+/METHODS.md
+/ecog-review.zip
+/ecog-formatted.zip
+
+# macOS
+.DS_Store
